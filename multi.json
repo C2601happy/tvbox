@@ -1,0 +1,48 @@
+{
+ "urls": [
+  {
+   "name": "★ 自用整合（推荐）",
+   "url": "https://cdn.jsdelivr.net/gh/C2601happy/tvbox@main/single.json"
+  },
+  {
+   "name": "极恶（主源原版）",
+   "url": "https://jijietvbox.lol/jieTVbox/jieluntan.json"
+  },
+  {
+   "name": "潇洒原版",
+   "url": "https://qist.wyfc.qzz.io/xiaosa/api.json"
+  },
+  {
+   "name": "电视自用jsm原版",
+   "url": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/jsm.json"
+  },
+  {
+   "name": "Clun在线原版",
+   "url": "https://clun.top/box.json"
+  },
+  {
+   "name": "王小二原版",
+   "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/"
+  },
+  {
+   "name": "牛二原版",
+   "url": "https://jijietvbox.lol/tv/niuer.json"
+  },
+  {
+   "name": "嗷呜原版",
+   "url": "https://jijietvbox.lol/tv/aowu.json"
+  },
+  {
+   "name": "饭太硬原版",
+   "url": "https://jijietvbox.lol/tv/fty.json"
+  },
+  {
+   "name": "小马线路原版",
+   "url": "http://47.96.82.41:5188/svip/svip.json"
+  },
+  {
+   "name": "俊于原版",
+   "url": "http://home.jundie.top:81/top98.json"
+  }
+ ]
+}
